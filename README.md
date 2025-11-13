@@ -1,4 +1,4 @@
-# GaragemJS 🚗
+# Crud Garagem em JavaScript 🚗
 
 Aplicação web simples para gerenciamento de veículos utilizando **HTML**, **CSS** e **JavaScript puro**.  
 O projeto permite cadastrar, listar, editar e excluir veículos de forma dinâmica, armazenando os dados no **LocalStorage** do navegador.
@@ -21,7 +21,5 @@ O projeto permite cadastrar, listar, editar e excluir veículos de forma dinâmi
 
 ---
 
-## 🧭 Como executar localmente
-1. Faça o clone do repositório:
-   ```bash
-   git clone https://github.com/gspencert/garagemJS.git
+## 🌐 Acesse o projeto online
+🔗 **[Clique aqui para acessar o GaragemJS](https://gspencert.github.io/garagemJS/)**
