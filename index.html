@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Carros</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <style>
+        .oculto {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-5">
+        <h1 class="mb-4">Gerenciamento de Carros (CRUD)</h1>
+        
+        <div class="card p-4 mb-4">
+            <h5 class="card-title">Cadastro de Carro</h5>
+            <form id="formCarro">
+                <input type="hidden" id="indiceEdicao" value="">
+                
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <label for="campoPlaca" class="form-label">Placa</label>
+                        <input type="text" class="form-control" id="campoPlaca" placeholder="Placa" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="campoHorario" class="form-label">Horário</label>
+                        <input type="time" class="form-control" id="campoHorario" placeholder="Horário" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="campoModelo" class="form-label">Modelo</label>
+                        <input type="text" class="form-control" id="campoModelo" placeholder="Modelo do Carro" required>
+                    </div>
+                </div>
+
+                <div class="row g-3 mt-2">
+                    <div class="col-md-8">
+                        <label for="campoComentario" class="form-label">Comentário</label>
+                        <textarea class="form-control" id="campoComentario" rows="1" placeholder="Observações"></textarea>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="campoNota" class="form-label">Nota</label>
+                        <input type="number" class="form-control" id="campoNota" placeholder="Nota (0-10)" min="0" max="10">
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex justify-content-end">
+                    <button type="submit" class="btn btn-primary me-2" id="botaoSalvar">Salvar</button>
+                    
+                    <button type="button" class="btn btn-danger oculto" id="botaoCancelar">Cancelar Edição</button>
+                </div>
+            </form>
+        </div>
+
+        <h5 class="mb-3">Carros Cadastrados</h5>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Placa</th>
+                        <th>Horário</th>
+                        <th>Comentário</th>
+                        <th>Nota</th>
+                        <th>Modelo</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaCarros">
+                    <tr>
+                        <td colspan="6">Nenhum carro cadastrado ainda.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
